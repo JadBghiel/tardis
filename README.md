@@ -105,7 +105,6 @@ The dashboard will open in your default web browser.
 
 ### Dashboard Usage Guide
 
-````markdown
 # Train Delay Dashboard – Usage Guide
 
 Welcome to the **Train Delay Dashboard**!  
@@ -201,7 +200,7 @@ This interactive dashboard is designed to help you explore, analyze, and predict
 ## Additional Notes
 
 - **Requirements:**  
-  - Python environment with required dependencies (see `requirements.txt` if provided)
+  - Python environment with required dependencies (see `requirements.txt`)
   - Streamlit installed
 
 ---
