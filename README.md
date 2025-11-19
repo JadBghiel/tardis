@@ -93,6 +93,7 @@ This project presents an end-to-end data analysis and prediction solution for tr
 ## Usage
 
 ### Running the Dashboard
+Make sure to click on "Run All" in the `tardis_eda.ipynb` file, then "Run All" in the `tardis_model.ipynb` file, this will create the necessary files to run the dashboard
 
 Start the Streamlit app by running:
 ```bash
